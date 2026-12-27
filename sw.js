@@ -1,4 +1,4 @@
-const CACHE="unishoping-seller-v4";
+const CACHE="unishoping-seller-v5";
 const PREFIX="unishoping-seller-";
 const FILES=["./","./index.html","./dashboard.html","./manifest.json"];
 self.addEventListener("install",e=>{self.skipWaiting();e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)))});
