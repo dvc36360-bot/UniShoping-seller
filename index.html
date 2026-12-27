@@ -24,6 +24,21 @@ h1,h2,h3{color:#2b4141}
 .bottom{background:rgba(255,254,250,.97);border-top:1px solid #d9dfd8;box-shadow:0 -5px 20px rgba(43,65,65,.05);backdrop-filter:blur(12px)}.bottom button{color:#718582}.bottom button.active{color:#078eaa}
 @media(max-width:700px){main{padding:16px 11px 30px}.hero{border-radius:17px;padding:19px}.stat,.panel{border-radius:13px}}
 
+
+/* UniShoping seller palette polish */
+:root{--green:#2b4141;--green2:#8ab9b5;--cream:#f5f5f0;--paper:#fffefa;--ink:#2b4141;--muted:#657675;--line:#d9e1dc;--orange:#0eb1d2}
+body{background:#f5f5f0!important;color:#2b4141!important}
+.top,.bottom{background:rgba(255,254,250,.97)!important;border-color:#d9e1dc!important;box-shadow:0 3px 16px rgba(43,65,65,.045)}
+.panel,.stat,.side,.product{background:#fffefa!important;border-color:#d9e1dc!important;box-shadow:0 7px 22px rgba(43,65,65,.06)}
+.hero{background:linear-gradient(118deg,#2b4141,#365d5d 72%,#0eb1d2 150%)!important;border:0!important;color:#fff!important;box-shadow:0 12px 30px rgba(43,65,65,.12)}
+.hero h1,.hero h2{color:#fff!important}.hero .eyebrow{color:#9deef0!important}.hero .muted{color:#e0eeeb!important}
+.btn{background:#0eb1d2!important;color:#fff!important;border-radius:11px!important}
+.form input,.form textarea,.form select{border-color:#d9e1dc!important;color:#2b4141}
+.form input:focus,.form textarea:focus,.form select:focus{outline:0;border-color:#0eb1d2!important;box-shadow:0 0 0 3px rgba(14,177,210,.13)}
+.side button.active{background:#e6f3f0!important;color:#2b4141!important}
+.bottom button.active{color:#078eaa!important}
+.notice,.status{background:#e6f3f0!important;color:#315b59!important;border-color:#cfe5df!important}
+
 </style></head><body><header class="top"><a class="brand" href="index.html">Uni<span>Shoping</span> <small style="font-size:11px;color:#777">SELLER</small></a><a class="buyer" href="https://dvc36360-bot.github.io/UniShoping/">Buyer app ↗</a></header><main><section class="hero"><div><p class="eyebrow">YOUR BUSINESS, YOUR SHOP</p><h1>Welcome to<br>Seller Centre.</h1><p class="muted">Manage your products and grow your business with UniShoping.</p></div><div class="hero-mark">▦</div></section><section class="panel"><p class="eyebrow">SELLER ACCOUNT</p><h2 id="heading">Sign in</h2><p class="muted">Use your UniShoping seller account. New sellers can create an account and set up their shop immediately.</p><div class="tabs"><button id="loginTab" class="active" type="button">Login</button><button id="registerTab" type="button">Create account</button></div><form class="form" id="authForm"><label id="nameWrap" hidden>Full name<input id="fullName" autocomplete="name"></label><label>Email address<input id="email" type="email" required autocomplete="email"></label><label>Password<input id="password" type="password" required minlength="6" autocomplete="current-password"></label><button class="btn" id="submit">Login to Seller Centre</button><p class="msg" id="message" aria-live="polite"></p></form><p class="small">Create your business profile and start adding products. No seller application is required.</p></section></main><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script>
 const SUPABASE_URL="https://puzztwyxohsihydgklym.supabase.co",SUPABASE_PUBLISHABLE_KEY="sb_publishable_oJZbEHtcsey2cK7ZdNWwhQ_yhO17Btm";
 const db=window.supabase?.createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY,{auth:{storage:window.sessionStorage,persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
