@@ -39,6 +39,18 @@ body{background:#f5f5f0!important;color:#2b4141!important}
 .bottom button.active{color:#078eaa!important}
 .notice,.status{background:#e6f3f0!important;color:#315b59!important;border-color:#cfe5df!important}
 
+
+/* UniShoping shared teal palette */
+:root{--deep:#2B4141;--orange:#0EB1D2;--orange2:#34E4EA;--green:#2B4141;--green2:#8AB9B5;--cream:#F7F5EF;--paper:#FFFEFB;--ink:#30312D;--muted:#77786F;--line:#DDD8CC;--shadow:0 10px 28px rgba(43,65,65,.07)}
+body{background:var(--cream)!important;color:var(--ink)}
+.top,.panel,.card,.product,.business,.order-card,.stat{background:var(--paper)!important;border-color:var(--line)!important}
+.hero{background:linear-gradient(120deg,#EAE6DC,#FFFEFB 65%,#DCEBE8)!important;border-color:#DDD8CC!important}
+.eyebrow,.brand b,.orange{color:var(--deep)!important}
+.btn,.btn.primary,.button,.submit,.tabs button.active{background:var(--deep)!important;color:#fff!important}
+.btn.secondary,.secondary,.filter,.tag{border-color:#8AB9B5!important;background:#EAE6DC!important;color:var(--deep)!important}
+.tag.active,.nav a.active,.bottom button.active{background:var(--cyan,#0EB1D2)!important;color:#07373E!important}
+input:focus,textarea:focus,select:focus{border-color:#0EB1D2!important;box-shadow:0 0 0 3px rgba(14,177,210,.14)!important}
+
 </style></head><body><header class="top"><a class="brand" href="index.html">Uni<span>Shoping</span> <small style="font-size:11px;color:#777">SELLER</small></a><a class="buyer" href="https://dvc36360-bot.github.io/UniShoping/">Buyer app ↗</a></header><main><section class="hero"><div><p class="eyebrow">YOUR BUSINESS, YOUR SHOP</p><h1>Welcome to<br>Seller Centre.</h1><p class="muted">Manage your products and grow your business with UniShoping.</p></div><div class="hero-mark">▦</div></section><section class="panel"><p class="eyebrow">SELLER ACCOUNT</p><h2 id="heading">Sign in</h2><p class="muted">Use your UniShoping seller account. New sellers can create an account and set up their shop immediately.</p><div class="tabs"><button id="loginTab" class="active" type="button">Login</button><button id="registerTab" type="button">Create account</button></div><form class="form" id="authForm"><label id="nameWrap" hidden>Full name<input id="fullName" autocomplete="name"></label><label>Email address<input id="email" type="email" required autocomplete="email"></label><label>Password<input id="password" type="password" required minlength="6" autocomplete="current-password"></label><button class="btn" id="submit">Login to Seller Centre</button><p class="msg" id="message" aria-live="polite"></p></form><p class="small">Create your business profile and start adding products. No seller application is required.</p></section></main><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script>
 const SUPABASE_URL="https://puzztwyxohsihydgklym.supabase.co",SUPABASE_PUBLISHABLE_KEY="sb_publishable_oJZbEHtcsey2cK7ZdNWwhQ_yhO17Btm";
 const db=window.supabase?.createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY,{auth:{storage:window.sessionStorage,persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
